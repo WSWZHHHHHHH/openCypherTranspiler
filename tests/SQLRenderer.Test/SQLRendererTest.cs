@@ -7,7 +7,7 @@ using System;
 using System.IO;
 using System.Linq;
 using System.Data;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
 using System.Diagnostics;
 using System.Threading.Tasks;
 using System.Runtime.InteropServices;

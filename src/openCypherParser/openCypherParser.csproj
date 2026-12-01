@@ -1,14 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup Condition=" '$(OS)' != 'Windows_NT' ">
-    <TargetFrameworks>netcoreapp2.1;netstandard2.0</TargetFrameworks>
-  </PropertyGroup>
-  
-  <PropertyGroup Condition=" '$(OS)' == 'Windows_NT' "> 
-    <TargetFrameworks>netcoreapp2.1;netstandard2.0;net462</TargetFrameworks>
-  </PropertyGroup>
-
   <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
     <IsPackable>true</IsPackable>
     <PackageId>openCypherTranspiler.openCypherParser</PackageId>
     <Description>openCypherTranspiler transpiles openCypher query language to a target relational query language, such as T-SQL.</Description>
@@ -30,10 +23,6 @@
 
   <ItemGroup>
     <PackageReference Include="Antlr4.Runtime.Standard" Version="4.7.2" />
-  </ItemGroup>
-
-  <ItemGroup Condition=" '$(TargetFramework)' == 'net462' ">
-    <PackageReference Include="System.ValueTuple" Version="4.5.0" />
   </ItemGroup>
 
   <ItemGroup>
